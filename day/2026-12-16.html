@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026-12-16 — FinOps Intelligence</title>
+<meta name="description" content="Daily cloud cost intelligence collected from RSS, GitHub, Hacker News and Reddit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230E1517'/><path d='M6 22h20M6 16h13M6 10h7' stroke='%23E9A13B' stroke-width='3' stroke-linecap='round'/></svg>">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="container">
+<header class="nav">
+<a href="../index.html" class="nav-brand">FinOps Intelligence</a>
+<nav class="nav-links" aria-label="Sections">
+<a href="../index.html" class="active" aria-current="page">Timeline</a>
+<a href="../dashboard.html">Dashboard</a>
+<a href="../search.html">Search</a>
+<a href="../tools.html">Tools</a>
+<a href="../archive.html">Archive</a>
+</nav>
+</header>
+<main id="main">
+
+<header class="masthead">
+<h1><time datetime="2026-12-16">2026-12-16</time></h1>
+<ul class="figures">
+<li><b>60</b><span>items</span></li>
+<li><b>6</b><span>categories</span></li>
+</ul>
+</header>
+
+
+<h2 class="section-title">Research<span class="count">43</span></h2>
+<div class="entries">
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.22965" target="_blank" rel="noopener">Client-Side Measurement of Free-Tier LLM Inference: Server-Side TTFT Tails and Reasoning Overhead across Three Providers</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.22965v1 Announce Type: new 
+Abstract: From 6,604 client-side probe samples (2026-09-25 to 2026-09-29, one request per provider every 3 minutes; Groq gpt-oss-20b, Gemini flash-lite, Mistral ministral-3b) we report a three-way 429 forensics result. Groq&#39;s 36.2% refusal rate is our own 200k/day token-quota exhaustion: the probe oversubscribed its token budget 1.52x (631.3 tokens/request = ~317 requests/day vs 480/day cadence). Gemini&#39;s 23.6% refusals are free-tier request-quota exhaustio</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span><span class="tag">cs.AI</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.22967" target="_blank" rel="noopener">MIA: Runtime-Reconfigurable Access to Model Internals in LLM Inference Engines</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.22967v1 Announce Type: new 
+Abstract: As Large Language Models (LLMs) and agents see broader deployment, runtime-time monitoring and intervention become increasingly important. This requires an inference engine to accept diverse requests asking for different layers, tokens, and vectors within one batched step, while meeting the latency targets. However, existing inference engines, which are primarily optimized for high-throughput text generation, are not designed to handle such hetero</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span><span class="tag">cs.CL</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.22970" target="_blank" rel="noopener">Pushdown Is Not Free: A Small-Scale Measurement of Storage-Side PII Redaction in Text-Cleaning Pipelines</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.22970v1 Announce Type: new 
+Abstract: Text-cleaning pipelines for LLMs increasingly face a compliance requirement: PII must be redacted before raw documents leave storage. The cheapest placement that satisfies it pushes only the redaction step onto storage nodes. We measure that minimum price on a FineWeb-style pipeline (20k documents, synthetic PII at three densities, n=3 per cell, n=6 for the d10 pull-everything baseline): redaction-only pushdown costs 1.19x time-to-ready at a 25% s</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span><span class="tag">cs.AI</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.22975" target="_blank" rel="noopener">Retry Safety in LLM Agents: Do Models Use or Misuse Idempotency Keys and Record Lookups?</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.22975v1 Announce Type: new 
+Abstract: When a side-effecting tool call fails with an unknown outcome, a blind retry can duplicate the effect, while never retrying leaves the work undone. We ask whether LLM agents use three levers an API can offer: a lookup that shows whether the operation happened, an optional idempotency key, and the error message. SafeRetry-Bench pairs fault and control variants of 30 tasks over three backend semantics, and varies whether the lookup shows the record </p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span><span class="tag">cs.CL</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.22983" target="_blank" rel="noopener">Making Every Willow Area Contiguous: Observations on Storage and Range Reconciliation</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.22983v1 Announce Type: new 
+Abstract: Willow is a data model for synchronisable hierarchical peer-to-peer data, while Earthstar is a distributed storage protocol and implementation project whose current v11 development uses Willow. Within a Willow namespace, Entries are described by three coordinates: subspace, hierarchical path, and timestamp. The specifications define both generic \texttt{3dRange}s and the more restricted notion of an \emph{Area}. Areas are not arbitrary three-dimen</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.22986" target="_blank" rel="noopener">Measure Once, Search Anywhere: Cross-GPU Energy Prediction for Sustainable Model Design</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.22986v1 Announce Type: new 
+Abstract: The energy a deployed vision model consumes is determined jointly by its architecture and by the GPU it runs on---yet designing models for a target device today requires measuring candidates on that device. We present MOSA (Measure Once, Search Anywhere), a hardware-aware model-design framework whose energy oracle is measured once, on a pool of reference GPUs, and thereafter transfers to unseen devices without any further profiling. A PCA-based an</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span><span class="tag">cs.AI</span><span class="tag">cs.AR</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.22988" target="_blank" rel="noopener">Episod: KV-Cache Affinity Routing for Distributed Multi-Turn LLM Serving</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.22988v1 Announce Type: new 
+Abstract: Large Language Model (LLM) inference engines avoid redundant prompt computation by caching Key-Value (KV) activations across shared sequence prefixes. While prefix caching reduces latency on a single GPU instance, its hit rate drops when multiple workers sit behind a stateless load balancer. Because round-robin and least-connection proxies assign each HTTP request independently, a multi-turn request reaches the replica holding its prior KV cache w</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.22993" target="_blank" rel="noopener">Balanced Hypergraph Partitioning in the Hyperedge-Stream Model</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.22993v1 Announce Type: new 
+Abstract: Balanced k-way hypergraph partitioning is a key preprocessing step in many applications. High-quality multilevel partitioners require the entire hypergraph in internal memory, which is impossible for very large instances and unaffordable when a partition is needed in a tiny fraction of the time of the computation it enables. Streaming algorithms address both regimes, but current streaming hypergraph partitioners operate in the vertex-stream model,</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.23000" target="_blank" rel="noopener">Preserving batch authorization under recipient aggregation</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.23000v1 Announce Type: new 
+Abstract: Batching amortizes approval costs, but repeated recipients still induce redundant address transmission and balance updates. Aggre- gating payments naively changes the ordered object that signers approved and can erase record-level auditability. We present an execution transformation that decodes a batch-local recipient dictionary, authenticates the original flat or indexed Merkle commit- ment, and coalesces balance writes while retaining every ord</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span><span class="tag">cs.CR</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.23004" target="_blank" rel="noopener">Evaluating Storage and I/O Efficiency of Geospatial Data Formats</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.23004v1 Announce Type: new 
+Abstract: Geospatial data is the foundation of modern GIScience. On one hand, with the rapid growth and advancement of sensing technologies (e.g., remote sensing, social sensing), the volume of geospatial data has increased exponentially, reaching unprecedented spatial and temporal granularity and scale. On the other hand, with the growing advancement of AI, geospatial foundation models and large-scale geocomputation, there is an increasing demand to effici</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.23026" target="_blank" rel="noopener">Albus: Network-Aware Expert Localization and Dynamic Balancing with Unified Scheduling for MoE Serving</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.23026v1 Announce Type: new 
+Abstract: Mixture-of-experts (MoE) models expand the capacity of large language models by increasing the number of expert parameters while activating only a small subset for each token. This sparse activation allows model capacity to grow without a proportional increase in per-token computation. The resulting growth in model size increasingly requires serving systems to distribute experts across multiple nodes, where fast intra-node links and slower inter-n</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span><span class="tag">cs.AI</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.23031" target="_blank" rel="noopener">Mixture-of-Quants: Hosting High-Precision LLMs at Low-Precision Memory Bandwidth</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.23031v1 Announce Type: new 
+Abstract: Serving a Large Language Model (LLM) to a single user is bound by memory bandwidth: every generated token requires the entire weight set to be read from memory. Quantising weights to 4 bits halves the traffic of an 8-bit model but measurably degrades reasoning. We propose Mixture-of-Quants (MoQ), which exploits the observation that at each decode step the difference between the 4-bit model&#39;s two highest token probabilities indicates whether the 8-</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span><span class="tag">cs.LG</span><span class="tag">cs.PF</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.23070" target="_blank" rel="noopener">Joint Token Reduction and Resource Allocation for Collaborative Vision Transformer Inference over Wireless Edge Networks</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.23070v1 Announce Type: new 
+Abstract: Although Vision Transformers (ViTs) have achieved remarkable performance in visual understanding tasks, the associated high computational and communication costs hinder efficient deployment in edge intelligence environments. Device-edge collaborative inference offers a promising approach by distributing model execution between edge devices and servers. This paper investigates distortion-aware device-edge collaborative ViT inference with token redu</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.23255" target="_blank" rel="noopener">HIVE-FL: Interactive System-Level Design-Space Exploration for Federated Vision on Heterogeneous Edge Cluster</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.23255v1 Announce Type: new 
+Abstract: Deploying federated learning (FL) for vision on heterogeneous edge clusters requires balancing accuracy, latency, energy, and client fairness, but benchmarks report static measurements and interactive tools omit device cost. Profiling 234 runs on an 8-board Jetson cluster (4x AGX Orin, 4x Orin Nano), we find equally accurate configurations differ by up to 5x in energy-to-target and over 10 points in worst-client accuracy. We propose HIVE-FL, an in</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span><span class="tag">cs.LG</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.23325" target="_blank" rel="noopener">Resource-Constrained LLM Inference in Edge Computing Systems with Provable Guarantees</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.23325v1 Announce Type: new 
+Abstract: Large language models (LLMs) have become increasingly popular nowadays with a wide range of promising applications. However, a key challenge is that the resource consumption of such models can be high even at the inference stage. This problem becomes especially exacerbated in resource-constrained mobile edge computing systems. In this paper, we propose a novel approach for optimizing LLM inference on edge servers with resource budget constraints. </p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span><span class="tag">cs.IT</span><span class="tag">cs.NI</span><span class="tag">math.IT</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.23372" target="_blank" rel="noopener">PACE: Resolving the Metadata-Layer Tradeoff in Object-Store-Backed Systems</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.23372v1 Announce Type: new 
+Abstract: Modern data systems increasingly store data in cloud object stores and maintain a separate metadata layer that references the data objects. The metadata layer significantly influences the overall system&#39;s cost, operational simplicity, latency, and guarantees, but existing designs compromise on at least one of these. We propose PACE, a new approach to building object-store-backed systems that achieves all four. PACE runs the metadata layer as a wri</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.23532" target="_blank" rel="noopener">CoKV: Accelerating Multi-Agent Serving with KV Page Ownership</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.23532v1 Announce Type: new 
+Abstract: Coding agents are a fast-growing LLM serving workload. Each agent repeatedly invokes model calls over an accumulating context reusing much of the KVCache state. Serving instances typically scale throughput through data-parallel attention. However, each data-parallel rank manages private KVCache, making KVCache access expensive and non-uniform: prefix loading from host memory or storage to GPU memory is limited to a single PCIe link, and cross-rank</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span><span class="tag">cs.AI</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.23636" target="_blank" rel="noopener">PULSE: Memory Contention-Aware Resource Orchestration for Video Analytics on a Shared AI-RAN GPU</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.23636v1 Announce Type: new 
+Abstract: AI-RAN enables low-latency video analytics (VA) by co-locating physical-layer (L1) processing and AI inference on a shared GPU. However, even with isolated GPU compute resources, AI inference disrupts latency-critical L1 processing through memory bandwidth contention. More importantly, AI configurations determine both the uplink workload and GPU interference experienced by L1 processing, creating a fundamental coupling overlooked by existing MEC a</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span><span class="tag">cs.NI</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.23711" target="_blank" rel="noopener">CloudFS: An Agent-Native Interface for Cloud Infrastructure Management</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.23711v1 Announce Type: new 
+Abstract: AI agents are increasingly used to manage live cloud infrastructure, where mistakes can disrupt services or destroy data. Reliable management requires discovering existing infrastructure, keeping that view current, and managing every operation, yet current cloud interfaces leave all of it to the agent. CLIs expose thousands of service-specific operations that execute immediately, and infrastructure-as-code tools see only the resources declared in </p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span><span class="tag">cs.AI</span><span class="tag">cs.SE</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.23904" target="_blank" rel="noopener">Let the Signal Set the Pace: Workload-Agnostic Adaptive Sampling</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.23904v1 Announce Type: new 
+Abstract: Sampling can preserve the overall trend of a monitored signal while missing the very events it is meant to capture. Periodic sampling cannot react when metrics alternate between stable and bursty periods, so short excursions and large values may fall entirely between samples. This motivates adaptive sampling: however, existing approaches often assume a particular signal structure or rely on workload-specific information or prediction models. To re</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span><span class="tag">cs.OS</span><span class="tag">cs.PF</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.24063" target="_blank" rel="noopener">Binary and Majority Consensus with Programmable Matter</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.24063v1 Announce Type: new 
+Abstract: In this paper, we study the consensus problem within programmable matter under the SILBOT model. We first consider binary consensus, where particles composing the matter must decide on one value among two possible initial choices. We then study majority consensus on two values, where particles must agree on the value that appears as the initial majority. We focus on quiescently terminating algorithms, i.e., each particle can locally detect termina</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.24139" target="_blank" rel="noopener">Secure Multi-Modal Federated Semantic Communication Framework Against Semantic Mismatch Poisoning Attacks</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.24139v1 Announce Type: new 
+Abstract: Federated learning (FL) enables users to utilize distributed semantic communication (SemCom) to collaboratively update individual multi-modal semantic encoders and associated semantic knowledge base (SKB) without sharing raw data. However, this multi-user collaborative update process exposes SKB to corrupted local semantic updates. Malicious users can poison local multi-modal training data by deliberately manipulating cross-modal pairings, while k</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.24451" target="_blank" rel="noopener">A Multi-Node Performance Evaluation of Shared Edge AI Inference</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.24451v1 Announce Type: new 
+Abstract: Edge-based Artificial Intelligence (AI) enables latency-sensitive applications by moving inference closer to data sources. While previous studies have demonstrated the feasibility of inference offloading for individual edge devices, the scalability of shared inference resources under concurrent workloads remains insufficiently understood. This paper experimentally evaluates a multi-node Edge AI architecture in which three roadside units (RSUs) con</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span><span class="tag">cs.AI</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.24468" target="_blank" rel="noopener">Mr Real Slim dweb Please Stand Up</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.24468v1 Announce Type: new 
+Abstract: Centralized cloud platforms simplify application development and deployment, but they can also introduce vendor lock-in, recurring costs, privacy concerns, and dependence on third-party infrastructure. This paper presents dweb OS, a local-first peer-to-peer platform that transforms a personal machine into a selfhosted cloud node. Its three-layer architecture combines an Alpine Linux foundation; a HyperDHT and WebRTC networking layer for peer disco</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span><span class="tag">cs.NI</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.24571" target="_blank" rel="noopener">RH-H3 Infinite: Real-Time and Long-Horizon Audiovisual Generation with a 33B Diffusion Transformer</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.24571v1 Announce Type: new 
+Abstract: RH-H3 Infinite sustains end-to-end 1:1 audiovisual generation with the 33B MiniMax-H3 diffusion transformer on eight RTX 5090 GPUs across two PCIe switches without NVLink. Two runs each produced 600.167 s of stereo audio and 768 x 1,344 video at 24 fps. From the first request after warm-up to local publication, they took 596.061 and 596.697 s (real-time factors 0.9932 and 0.9942). A fixed window bounds per-step work but repeatedly exposes the mode</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span><span class="tag">cs.MM</span><span class="tag">cs.SD</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.24719" target="_blank" rel="noopener">Lean Mean Tracing Machines: Continuous Validation of the Confidential Consortium Framework</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.24719v1 Announce Type: new 
+Abstract: Distributed systems are notoriously difficult to design and implement correctly because they require careful reasoning about concurrency, partial failures, and asynchronous communication. The Confidential Consortium Framework (CCF), an open-source platform for developing trustworthy and reliable cloud applications, is no exception to these challenges.
+  This paper reports our experience applying smart casual verification, which combines formal spe</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span><span class="tag">cs.LO</span><span class="tag">cs.SE</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.24905" target="_blank" rel="noopener">FlashFix: Live Failure Recovery for Distributed Training via Node Hot-Swapping</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.24905v1 Announce Type: new 
+Abstract: This paper presents FlashFix, a failure recovery system for large-scale training that fails over to hot standbys instead of restarting the job. Existing systems reduce the cost of either checkpointing training state or restarting the training job. Yet each failure still leaves tens of thousands of GPUs stalled for minutes. FlashFix avoids both costs by keeping up-to-date training replicas on the standby nodes that operators already provision, and </p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.23294" target="_blank" rel="noopener">Impact of Measurement-Calibrated Periodic Large Language Model Training Loads on System Frequency and Inter-Area Oscillations</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.23294v1 Announce Type: cross 
+Abstract: Campuses that train large language models draw power that rises and falls with every training step, whereas grid studies assume synthetic waveforms that step about once per second. We derive the load from measured multi-node training jobs. The measured load is a nearly periodic step waveform at 0.09-0.10 Hz, a tenth of the assumed frequency, with a fundamental amplitude of 5.5-15% of mean power, in the band of primary frequency control. In singl</p>
+
+<div class="entry-tags">
+<span class="tag">eess.SY</span><span class="tag">cs.DC</span><span class="tag">cs.SY</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.24012" target="_blank" rel="noopener">Where the Interconnect Time Goes in MoE Decode - from System-on-Wafer to Scale-Out Clusters</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.24012v1 Announce Type: cross 
+Abstract: Interconnect provisioning is a first-order design problem for prefill/decode-disaggregated Mixture-of-Experts (MoE) serving, yet aggregate communication costs do not identify the limiting resource or the optimization that addresses it. We introduce boundness, a per-node attribution of wall-clock time to compute, memory, network transmission, network latency, and synchronization. A trace-driven discrete-event fabric simulator computes this attrib</p>
+
+<div class="entry-tags">
+<span class="tag">cs.AR</span><span class="tag">cs.DC</span><span class="tag">cs.PF</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.24154" target="_blank" rel="noopener">Automated tuning of GPU kernel parameters via RunTime Compilation for the ALICE Online reconstruction</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.24154v1 Announce Type: cross 
+Abstract: The ALICE GPU TPC reconstruction is implemented by many GPU functions (kernels). Each kernel requires a block and a grid size to control GPU thread spawning, and may also need additional parameters like memory buffer sizes or pre-processing flags. Moreover, ALICE undertakes an aggressive GPU optimization by mapping grid and block sizes to launch bounds, optional compiler hints affecting hardware resource usage. By exploiting RunTime Compilation,</p>
+
+<div class="entry-tags">
+<span class="tag">hep-ex</span><span class="tag">cs.DC</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.24288" target="_blank" rel="noopener">Frozen FjORD: Faster Federated Learning via Staged Frozen Ordered Dropout</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.24288v1 Announce Type: cross 
+Abstract: Modern distributed systems include clients with varying computational resources, making it harder to train a shared global model when some clients lack sufficient resources. To address this problem, Ordered Dropout (OD) and its federated instantiation, FjORD, were proposed. The method restricts each client to the nested subnetworks of a shared model that fit its computational budget. However, its straightforward use can slow convergence because </p>
+
+<div class="entry-tags">
+<span class="tag">cs.LG</span><span class="tag">cs.DC</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.24307" target="_blank" rel="noopener">SIEVE: Scalable Interpretability &amp; EValuation Engine</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.24307v1 Announce Type: cross 
+Abstract: Studying, developing, and deploying large language models (LLMs) requires analyzing their behavior and internal representations. As LLMs are deployed widely, even rare model failure modes can have outsized impact, and researchers need scalable systems for LLM safety and alignment research. We present SIEVE (Scalable Interpretability \&amp; EValuation Engine): open source infrastructure that supports diverse research workflows, ranging from red-team </p>
+
+<div class="entry-tags">
+<span class="tag">cs.LG</span><span class="tag">cs.AI</span><span class="tag">cs.DC</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.24450" target="_blank" rel="noopener">PairLens: Uncloaking the Secret Representation Space of Linearly Obfuscated LLMs</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.24450v1 Announce Type: cross 
+Abstract: Outsourced LLM inference meets the computational demands of modern models but raises critical privacy concerns, as exposed hidden states can be inverted to reconstruct prompts and responses. Recent defenses protect hidden states by obfuscating them into a private representation space via joint model-embedding obfuscation. However, residual connections across cloud-executed layers enforce a structural vulnerability: intermediate representations m</p>
+
+<div class="entry-tags">
+<span class="tag">cs.CR</span><span class="tag">cs.DC</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.24681" target="_blank" rel="noopener">A Blockchain-Based Confidentiality-Preserving Electronic Voting System, with Negligible-Knowledge Verification</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.24681v1 Announce Type: cross 
+Abstract: Electronic voting systems face critical security challenges, including ballot privacy, coercion resistance, and trust centralisation. Existing blockchain-based voting approaches typically sacrifice privacy for transparency or suffer from scalability limitations that prevent practical deployment. This paper presents a blockchain-based electronic voting system that combines homomorphic encryption with a negligible- knowledge verification technique</p>
+
+<div class="entry-tags">
+<span class="tag">cs.CR</span><span class="tag">cs.CY</span><span class="tag">cs.DC</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.24686" target="_blank" rel="noopener">Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.24686v1 Announce Type: cross 
+Abstract: An Optical Broadcast Memory (OBM) removes model weights from accelerator HBM by broadcasting them over fiber to activation-stationary accelerators, and it serves LLM decode at the throughput of an HBM baseline or better. Prefill is the harder half. A prompt brings thousands of tokens, but a pass can apply a streamed weight to only as many tokens as the accelerator keeps up with at the fiber rate: 262 at 3.2 TB/s. Long prompts must be chunked ove</p>
+
+<div class="entry-tags">
+<span class="tag">cs.AR</span><span class="tag">cs.DC</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.24797" target="_blank" rel="noopener">A Novel Framework for Decentralized Hybrid Federated and Split Learning</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.24797v1 Announce Type: cross 
+Abstract: Split Learning (SL) is a distributed learning framework where a deep learning model is split into parts, and devices (clients) may offload the processing task of a part to a helper, i.e., a computationally-powerful device. This allows clients with limited capabilities to participate in the training. When clients&#39; resources are highly heterogeneous, hybrid federated and split learning (HFSL) supports both modes, i.e., Federated Learning (FL) or S</p>
+
+<div class="entry-tags">
+<span class="tag">cs.NI</span><span class="tag">cs.DC</span><span class="tag">cs.LG</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.24808" target="_blank" rel="noopener">TOPSPIN: A Domain-Specific Choreographic Language for Performance Analysis of Distributed Systems</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.24808v1 Announce Type: cross 
+Abstract: Analyzing performance properties in distributed systems is challenging, because probabilistic behavior and asynchronous concurrency is common. Existing approaches for modeling and analyzing these systems target narrow classes of properties, give approximate rather than sound guarantees, or do not scale to realistic systems. We present TOPSPIN, a probabilistic, asynchronous choreographic language for modeling and analyzing networked protocols. Ch</p>
+
+<div class="entry-tags">
+<span class="tag">cs.PL</span><span class="tag">cs.DC</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2612.25078" target="_blank" rel="noopener">Estimating LLM Serving Latency Near and Beyond the Training Data</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2612.25078v1 Announce Type: cross 
+Abstract: Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, the model, or the deployment&#39;s configuration differs from the training data, and how much one measured run on the target GPU improves them. We predict time per output token (TPOT) with a roofline bound computed from public specific</p>
+
+<div class="entry-tags">
+<span class="tag">cs.PF</span><span class="tag">cs.DC</span><span class="tag">cs.LG</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2606.15376" target="_blank" rel="noopener">CoAgent: Concurrency Control for Multi-Agent Systems</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2606.15376v2 Announce Type: replace 
+Abstract: LLM agents increasingly operate concurrently on shared live systems, including production clusters, collaborative documents, and digital office platforms. Each agent reasons within a private context while acting through tool calls whose effects are immediately visible to others. When these calls interleave, even locally sound decisions can produce states unreachable by any serial execution. Prompting agents to handle concurrency without a prot</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span><span class="tag">cs.AI</span><span class="tag">cs.MA</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2607.08565" target="_blank" rel="noopener">SMetric: Rethink LLM Scheduling for Serving Agents with Balanced Session-centric Scheduling</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2607.08565v4 Announce Type: replace 
+Abstract: LLM scheduling is critical to serving, yet how well existing designs fit agentic serving--where agents, not humans, issue the requests--remains unclear. Agents shift the workload in two ways: they consume many more tokens than humans, so the cluster must provide high throughput (TPS) at low latency; and their requests reuse far more KV\$ than chat.
+  Existing schedulers still trade off load balance against KV\$ reuse: cache-aware schedulers ma</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span><span class="tag">cs.AI</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2611.13309" target="_blank" rel="noopener">PegasusAI Studio: Legible Cyberinfrastructure for AI-Assisted Scientific Workflows</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2611.13309v2 Announce Type: replace 
+Abstract: AI coding agents can now construct scientific workflows, but operating them on shared cyberinfrastructure (CI) raises problems that code generation does not solve. Agents need current knowledge of the workflow system and its execution sites and access to the runtime state of distributed executions, while facilities need to attribute every agent action to a user and bound it by that user&#39;s privileges. We present PegasusAI Studio, an AI-assisted</p>
+
+<div class="entry-tags">
+<span class="tag">cs.DC</span><span class="tag">cs.AI</span><span class="tag">cs.SE</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2501.19082" target="_blank" rel="noopener">A Bias-Correction Decentralized Stochastic Gradient Algorithm with Momentum Acceleration</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2501.19082v3 Announce Type: replace-cross 
+Abstract: Decentralized stochastic optimization algorithms can process large-scale data sets in parallel. Unlike centralized stochastic gradient descent (CSGD), the convergence behavior of decentralized algorithms is influenced by the network sparsity, which amplifies the impact of stochastic noise and data heterogeneity, leading to a longer transient time required to achieve linear speedup. In this paper, we propose a momentum-accelerated decentr</p>
+
+<div class="entry-tags">
+<span class="tag">cs.LG</span><span class="tag">cs.DC</span><span class="tag">math.OC</span><span class="tag">stat.ML</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://arxiv.org/abs/2607.08137" target="_blank" rel="noopener">Securing Autonomous Vehicle Systems via Twin-Aware Federated Reinforcement Learning</a></h3>
+<p class="entry-meta">
+<span class="chip">Arxiv Cloud Computing</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">arXiv:2607.08137v2 Announce Type: replace-cross 
+Abstract: Federated reinforcement learning (FRL) is crucial for enabling collaborative learning across multiple agents without sharing raw data, thereby enhancing privacy and scalability in the decision-making process within dynamic vehicular environments. However, poisoning attacks pose a significant threat to the security and reliability of FRL-based systems, particularly in safety-critical autonomous driving, where this vulnerability remains la</p>
+
+<div class="entry-tags">
+<span class="tag">cs.CR</span><span class="tag">cs.DC</span><span class="tag">cs.LG</span><span class="tag">cs.NI</span>
+</div>
+
+</article>
+
+</div>
+
+<h2 class="section-title">Tools<span class="count">8</span></h2>
+<div class="entries">
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://github.com/Mattbusel/tokio-prompt-orchestrator" target="_blank" rel="noopener">[Mattbusel/tokio-prompt-orchestrator] Your agents ask twice. You pay once. Rust LLM proxy: a repeated prompt goes upstream once, retries are capped in dollars</a></h3>
+<p class="entry-meta">
+<span class="chip">Github</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">Your agents ask twice. You pay once. Rust LLM proxy: a repeated prompt goes upstream once, retries are capped in dollars, spend is reserved before the call. +0.5 ms, 55 MB, 16 MB image.</p>
+
+<div class="entry-tags">
+<span class="tag">llm-cost</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://www.doit.com/blog/" target="_blank" rel="noopener">Cloud Intelligence™ Blog</a></h3>
+<p class="entry-meta">
+<span class="chip">Www.Doit.Com</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">Cloud Intelligence™ Blog DoiT named a Visionary in the 2026 Gartner® Magic Quadrant™ for Cloud and AI DoiT named a Visionary in the 2026 Gartner® Magic Quadrant™ → Cloud Intelligence™ Product Solutions 60 Integrations Resources Pricing AI Hub Per-Customer Showback &amp; Chargeback CloudFlow Real-time Anomaly Detection Insights Unit Economics Cloud Diagrams Allocations Cost &amp; Usage PerfectScale for Commitments PerfectScale for Kubernetes PerfectScale for Data Platforms Benchmarks Headless Finops FinO</p>
+
+<div class="entry-tags">
+<span class="tag">finops</span><span class="tag">cloud cost</span><span class="tag">cloud-finops</span><span class="tag">kubernetes cost</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://github.com/microsoft/TokenEconomizer" target="_blank" rel="noopener">[microsoft/TokenEconomizer] Experience-Driven Black-Box Cost Control for Coding Agents</a></h3>
+<p class="entry-meta">
+<span class="chip">Github</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">Experience-Driven Black-Box Cost Control for Coding Agents</p>
+
+<div class="entry-tags">
+<span class="tag">cost-optimization</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://github.com/Corange-xw/lianxu" target="_blank" rel="noopener">[Corange-xw/lianxu] lianxu - an offline focus and habit app built on the CTDP and RSIP self-control methods (Windows / Android)</a></h3>
+<p class="entry-meta">
+<span class="chip">Github</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">lianxu - an offline focus and habit app built on the CTDP and RSIP self-control methods (Windows / Android)</p>
+
+<div class="entry-tags">
+<span class="tag">focus</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://www.cloudzero.com/blog" target="_blank" rel="noopener">CloudZero Blog: Expert Cloud Cost Advice And Tips</a></h3>
+<p class="entry-meta">
+<span class="chip">Www.Cloudzero.Com</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">CloudZero Blog: Expert Cloud Cost Advice And Tips Can you capitalize AI spend? See how we did it in our webinar on 12/16 Register now Why CloudZero Solutions Finance Engineering Operations Minimize Waste Waste, found at the level it actually happens Reduce Risk Risk gets caught where it starts, not where it lands Drive Growth Every AI dollar tied to the outcome it produced Platform Platform Features Optimize Explorer Analytics AI Hub AI Signals Budgets &amp; Forecasting Spend Monitoring Dimensions T</p>
+
+<div class="entry-tags">
+<span class="tag">finops</span><span class="tag">cloud cost</span><span class="tag">cloud-finops</span><span class="tag">kubernetes cost</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://www.vantage.sh/blog" target="_blank" rel="noopener">Blog | Vantage</a></h3>
+<p class="entry-meta">
+<span class="chip">Www.Vantage.Sh</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">Vantage Features Reporting Cost Reports Canvas Virtual Tagging FinOps Agent Budgets Unit Costs LLM Token Allocation Tokenomics Kubernetes Network Cost Visibility Asset Inventory Optimization Automated Waste Detection Autopilot for AWS Savings Plans Platform Team Management MCP Data Exports Terraform Solutions By Persona For Developers For Finance For Management For MSPs By Use Case Cost Allocation Commitment Coverage Accountability AI Workflows Integrations Cloud AWS Azure Google Cloud Cloudflar</p>
+
+<div class="entry-tags">
+<span class="tag">finops</span><span class="tag">cloud cost</span><span class="tag">cloud-finops</span><span class="tag">kubernetes cost</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://www.cloud-cost-optimization.org/" target="_blank" rel="noopener">Cloud Cost Optimization &amp; FinOps Automation</a></h3>
+<p class="entry-meta">
+<span class="chip">Www.Cloud Cost Optimization.Org</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">Cloud Cost Optimization &amp; FinOps Automation Skip to content $ Cloud Cost Optimization FinOps Automation Home Ingestion Anomaly &amp; Budgets Architecture Tagging $ Cloud Cost Optimization &amp; FinOps Automation Production-focused engineering for automating cloud billing, cost governance, and FinOps workflows
+      across AWS, GCP, and Azure — built for FinOps engineers, cloud architects, DevOps, and Python automation builders. FinOps Architecture Billing Ingestion Tagging &amp; Validation Anomaly &amp; Budgets</p>
+
+<div class="entry-tags">
+<span class="tag">finops</span><span class="tag">cloud cost</span><span class="tag">cloud-finops</span><span class="tag">kubernetes cost</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://www.prosperops.com/blog/" target="_blank" rel="noopener">
+        Cloud FinOps Plus AWS, Azure, and Google Cloud Cost Optimization - ProsperOps    </a></h3>
+<p class="entry-meta">
+<span class="chip">Www.Prosperops.Com</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">Cloud FinOps Plus AWS, Azure, and Google Cloud Cost Optimization - ProsperOps Why ProsperOps Products Rate Optimization Autonomous Discount Management Amazon Web Services Google Cloud Microsoft Azure WORKLOAD Optimization Autonomous Resource Management Scheduler CAPABILITIES Intelligent Showback Effective Savings Rate Commitment Lock-In Risk Data Export Solutions Solutions Finance Platform and SRE FinOps Private Equity Request a free savings analysis Sign Up Resources Learn &amp; Meet Library Blog P</p>
+
+<div class="entry-tags">
+<span class="tag">finops</span><span class="tag">cloud cost</span><span class="tag">cloud-finops</span><span class="tag">kubernetes cost</span>
+</div>
+
+</article>
+
+</div>
+
+<h2 class="section-title">Community<span class="count">6</span></h2>
+<div class="entries">
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://www.duckbillgroup.com/blog/" target="_blank" rel="noopener">Blog - Duckbill</a></h3>
+<p class="entry-meta">
+<span class="chip">Www.Duckbillgroup.Com</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">Blog - Duckbill Skip to content Platform Skyway Your unified AI and cloud data platform Pricing One plan, set by your contract value Integrations Skyway connects to cloud and compute Services Inference contracts AI model labs and compute negotiations Neocloud contracts GPU capacity deals on terms that hold up Hyperscaler contracts Cloud contract negotiations done right Use cases Strategic finance Forecast with confidence Procurement Get the best contract terms possible Engineering leadership Be </p>
+
+<div class="entry-tags">
+<span class="tag">finops</span><span class="tag">cloud cost</span><span class="tag">cloud-finops</span><span class="tag">kubernetes cost</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://www.finops.org/community/finops-podcast/" target="_blank" rel="noopener">FinOpsPod: The FinOps Podcast</a></h3>
+<p class="entry-meta">
+<span class="chip">Www.Finops.Org</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">FinOpsPod: The FinOps Podcast Close Search Loading... AI FinOps Topics AI FinOps Optimization FinOps Using AI Executive Strategy Alignment Technology Categories Adopting FinOps Intersecting Disciplines Shift Left FOCUS Specification Community Events Jobs Board Training Framework FOCUS Assets Asset Library Foundation Insights FinOps Landscape State of FinOps KPIs Terminology Session Library About What is FinOps Mission &amp; Structure Member Organizations Governing Board Technical Advisory Council Am</p>
+
+<div class="entry-tags">
+<span class="tag">finops</span><span class="tag">cloud cost</span><span class="tag">cloud-finops</span><span class="tag">kubernetes cost</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://www.forbes.com/councils/forbestechcouncil/" target="_blank" rel="noopener">Forbes Technology Council</a></h3>
+<p class="entry-meta">
+<span class="chip">Www.Forbes.Com</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">Forbes Technology Council Sign Up For Newsletters Games Share a News Tip Featured Featured Breaking News White House Watch Daily Cover Stories Forbes Daily Briefing Video Series Meet The Forbes 30 Under 30 Class Of 2027 The Forbes CIO Next List: 2026 C-Suite Unscripted Editorial Video Series The AI Economics Wall: Why Boardrooms Are Demanding Real-Time ROI On Autonomous Systems | Paid Program Celebrating 10 Years Of Student Visionaries And The 2027 Class That Will Carry The Campaign Forward | Pa</p>
+
+<div class="entry-tags">
+<span class="tag">finops</span><span class="tag">cloud cost</span><span class="tag">cloud-finops</span><span class="tag">kubernetes cost</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://lighthousetechnology.ai/insights/" target="_blank" rel="noopener">FinOps Insights, Guides &amp; Cloud Cost Analysis | Lighthouse</a></h3>
+<p class="entry-meta">
+<span class="chip">Lighthousetechnology.Ai</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">FinOps Insights, Guides &amp; Cloud Cost Analysis | Lighthouse FinOps Insights, Guides &amp; Cloud Cost Analysis Expert analysis on FinOps, IBM Cloudability, Apptio, Turbonomic, cloud cost optimisation and AI cost management. Lighthouse is an IBM Gold Partner providing FinOps and cloud cost management and optimisation for organisations spending between £3m and £80m a year on cloud. Its managed FinOps as a Service offering is called ViaNova. Home ViaNova: Lighthouse FinOps as a Service FinOps What is Fin</p>
+
+<div class="entry-tags">
+<span class="tag">finops</span><span class="tag">cloud cost</span><span class="tag">cloud-finops</span><span class="tag">kubernetes cost</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://learn.microsoft.com/en-us/cloud-computing/finops/" target="_blank" rel="noopener">FinOps documentation - Cloud Computing | Microsoft Learn</a></h3>
+<p class="entry-meta">
+<span class="chip">Learn.Microsoft.Com</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">FinOps documentation - Cloud Computing | Microsoft Learn Skip to main content This browser is no longer supported. Upgrade to Microsoft Edge to take advantage of the latest features, security updates, and technical support. Download Microsoft Edge More info about Internet Explorer and Microsoft Edge FinOps documentation FinOps combines financial management principles with cloud engineering and operations to provide organizations with a better understanding of their cloud spending. It also helps </p>
+
+<div class="entry-tags">
+<span class="tag">finops</span><span class="tag">cloud cost</span><span class="tag">cloud-finops</span><span class="tag">kubernetes cost</span>
+</div>
+
+</article>
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://x.finops.org/" target="_blank" rel="noopener">Tokenomicon + FinOps X</a></h3>
+<p class="entry-meta">
+<span class="chip">X.Finops.Org</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">Tokenomicon + FinOps X Skip to main content Tokenomicon + FinOps X U.S. UK/EUR Featured talks Speakers Sign up for updates Open menu Close menu Featured talks Speakers Sign up for updates Tokenomicon + FinOps X U.S. UK/EUR Sign up for updates The vendor-neutral home for AI FinOps, AI Economics &amp; Technology Value London February 8–9, 2027 · Barbican Explore London San Diego June 7–10, 2027 · Marriott Marquis Explore San Diego US &amp; Europe 2026 Combined 40,000+ Livestream Attendees 4,500+ In-Person</p>
+
+<div class="entry-tags">
+<span class="tag">finops</span><span class="tag">cloud cost</span><span class="tag">cloud-finops</span><span class="tag">kubernetes cost</span>
+</div>
+
+</article>
+
+</div>
+
+<h2 class="section-title">Gcp<span class="count">1</span></h2>
+<div class="entries">
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://cloud.google.com/blog/topics/cost-management" target="_blank" rel="noopener">Cost Management | Google Cloud Blog</a></h3>
+<p class="entry-meta">
+<span class="chip">Cloud.Google.Com</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">Cost Management | Google Cloud Blog Jump to Content Cloud Blog Contact sales Get started for free Cloud Blog Solutions &amp; technology AI &amp; Machine Learning API Management Application Development Application Modernization Chrome Enterprise Compute Containers &amp; Kubernetes Data Analytics Databases DevOps &amp; SRE Maps &amp; Geospatial Security Security &amp; Identity Threat Intelligence Infrastructure Infrastructure Modernization Networking Productivity &amp; Collaboration SAP on Google Cloud Storage &amp; Data Transfe</p>
+
+<div class="entry-tags">
+<span class="tag">finops</span><span class="tag">cloud cost</span><span class="tag">cloud-finops</span><span class="tag">kubernetes cost</span>
+</div>
+
+</article>
+
+</div>
+
+<h2 class="section-title">Azure<span class="count">1</span></h2>
+<div class="entries">
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://techcommunity.microsoft.com/category/azure/blog/finopsblog" target="_blank" rel="noopener">FinOps Blog | Microsoft Community Hub</a></h3>
+<p class="entry-meta">
+<span class="chip">Techcommunity.Microsoft.Com</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">FinOps Blog | Microsoft Community Hub Open Side Menu Skip to content Tech Community Community Hubs Products Topics Blogs Events Skills Hub Community Register Sign In Microsoft Community Hub Communities Products Azure FinOps Blog Recent Blogs 4 MIN READ AI for FinOps: bringing the cost answer to where decisions are made Cloud cost is now everyone&#39;s job. Developers want to know what a workload will cost before it ships, FinOps practitioners want to know why the bill changed, and operations teams w</p>
+
+<div class="entry-tags">
+<span class="tag">finops</span><span class="tag">cloud cost</span><span class="tag">cloud-finops</span><span class="tag">kubernetes cost</span>
+</div>
+
+</article>
+
+</div>
+
+<h2 class="section-title">Report<span class="count">1</span></h2>
+<div class="entries">
+
+<article class="entry">
+<h3 class="entry-title"><a href="https://data.finops.org/" target="_blank" rel="noopener">State of FinOps 2026 Report</a></h3>
+<p class="entry-meta">
+<span class="chip">Data.Finops.Org</span>
+<span class="entry-cat"><time datetime="2026-12-16">2026-12-16</time></span>
+</p>
+<p class="entry-summary">State of FinOps 2026 Report The 2027 State of FinOps Survey is now live Take the survey 6th annual survey since 2020 1,192 respondents Representing $83bn+ in annual cloud spend View the Data Library Executive Summary About Team Priorities Technology Categories Intersecting Disciplines Tooling AI FOCUS Conclusion Data Library The 6th Annual State of FinOps survey is a snapshot from the global FinOps community. FinOps has accelerated into a proactive, technology-wide discipline. AI dominates the f</p>
+
+<div class="entry-tags">
+<span class="tag">finops</span><span class="tag">cloud cost</span><span class="tag">cloud-finops</span><span class="tag">kubernetes cost</span>
+</div>
+
+</article>
+
+</div>
+
+
+<a href="../index.html" class="back-link">Back to timeline</a>
+
+</main>
+<footer class="footer">
+<span>FinOps Intelligence Agent</span>
+<span>Collected from RSS, GitHub, Hacker News and Reddit</span>
+<a href="../index.html">Home</a>
+</footer>
+</div>
+</body>
+</html>
